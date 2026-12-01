@@ -1,17 +1,31 @@
+:root{
+  --GRIS: #edeced;
+  --BLANC: #FFFFFF;
+  --ROUGE: #d62e28;
+  --GRIS_FONCE: #908d95;
+  --ROUGE_CLAIR: #ce746c;
+  --TEXTE: #3a2f3a;
+}
+
 html {
-  background-color: darkred;
+  background-color: var(--GRIS);
 }
 body{
-  background-color: #0055ff;
+  background-color: var(--GRIS);
 }
 article{
-  background-color: #8b7400;
+  background-color: var(--GRIS);
 }
 p{
-  background-color: #5eff00;
+  background-color: var(--GRIS);
+  color: var(--TEXTE);
 }
 li{
-  background-color: #dd00ff;
+  background-color: var(--GRIS);
+  color: var(--TEXTE);
+}
+h2{
+  color: var(--TEXTE);
 }
 .image-texte, .vie-etudiante {
   display: flex;
@@ -23,7 +37,8 @@ li{
 }
 
 .bloc-competence {
-  background-color: pink;
+  border: solid 2px var(--ROUGE);
+  background-color: var(--BLANC);
   display: flex;
   align-items: center;
   gap: 20px;
