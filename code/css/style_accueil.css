@@ -7,25 +7,36 @@
   --TEXTE: #3a2f3a;
 }
 
-html {
-  background-color: var(--GRIS);
-}
 body{
   background-color: var(--GRIS);
+  font-family: Arial, Helvetica, sans-serif;
+  color: var(--TEXTE);
 }
+main {
+  padding: 20px 40px;
+}
+
 article{
-  background-color: var(--GRIS);
+  background-color: var(--BLANC);
+  padding: 15px;
 }
-p{
-  background-color: var(--GRIS);
-  color: var(--TEXTE);
+
+h2, h3{
+  color: var(--ROUGE);
 }
-li{
-  background-color: var(--GRIS);
-  color: var(--TEXTE);
+
+hr {
+  border: none;
+  height: 2px;
+  background-color: var(--GRIS_FONCE);
+  margin: 20px 0;
 }
-h2{
-  color: var(--TEXTE);
+
+.zoom img {
+  transition: transform 0.3s;
+}
+.zoom img:hover {
+  transform: scale(1.1);
 }
 .image-texte, .vie-etudiante {
   display: flex;
@@ -42,6 +53,7 @@ h2{
   display: flex;
   align-items: center;
   gap: 20px;
+  padding: 10px;   /* NOUVEAU : espace entre le cadre et le contenu */
 }
 .image-texte img{
   width: 200px;
@@ -56,4 +68,3 @@ h2{
   flex-direction: column;
   gap: 20px;
 }
-
