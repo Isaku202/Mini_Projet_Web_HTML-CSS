@@ -8,7 +8,10 @@
   </head>
 
   <body>
-    <header></header>
+    <header>
+     <!-- met le logo du BUT Informatique dans un <h1> parce que j'ai un avertissement sinon dans le validator.w3
+     PS : Oublie pas de passer ton html sur : https://validator.w3.org/ -->
+    </header>
 
     <main>
       <article class="image-texte">
@@ -47,7 +50,9 @@
       </article>
       <hr>
       <article class="image-texte">
-        <a href="https://iut.univ-tlse3.fr/"><img src="../images/accueil/IUT.png" alt="photo"></a>
+        <div class="zoom">
+          <a href="https://iut.utoulouse.fr/"><img src="../images/accueil/IUT.png" alt="Photo de l'IUT de Toulouse"></a>
+        </div>
         <div>
           <h2>
             Historique de l'IUT Informatique Toulouse Rangueil
@@ -73,11 +78,14 @@
             nombreux étudiants en informatique.
           </p>
           <p>
-            Sources : <a href="iut.utoulouse.fr/decouvrir-l-iut">iut.utoulouse.fr/decouvrir-l-iut</a> et
-            <a href="iut.utoulouse.fr/bachelor-specialite-informatique">iut.utoulouse.fr/bachelor-specialite-informatique</a>
+            Sources : <a href="https://iut.utoulouse.fr/decouvrir-l-iut">iut.utoulouse.fr/decouvrir-l-iut</a> et
+            <a href="https://iut.utoulouse.fr/bachelor-specialite-informatique">iut.utoulouse.fr/bachelor-specialite-informatique</a>
           </p>
           <ul>
-
+            <li>IUT Toulouse - Auch - Castres, Département Informatique</li>
+            <li>Adresse : 133 B, Avenue de Rangueil, BP 67701, 31077 TOULOUSE cedex 4</li>
+            <li>E-mail du secrétariat : contact.info@iut-tlse3.fr</li>
+            <li>Téléphone : 05 62 25 87 61 / 05 62 25 87 64</li>
           </ul>
         </div>
       </article>
@@ -87,29 +95,153 @@
           Les compétences du BUT Informatique
         </h2>
         <section class="bloc-competence">
-          <img src="../images/accueil/test.png" alt="photo">
+          <img src="../images/accueil/C01.jpeg" alt="photo">
           <div>
             <h3>
-              Titre compétence 1
+              RNCP41588BC01 - Réaliser un développement d’application
             </h3>
             <ul>
-              <li>Compétence fondamentale 1</li>
-              <li>Compétence fondamentale 2</li>
-              <li>Compétence fondamentale 3</li>
+              <li>Implémenter des conceptions simples</li>
+              <li>Développer des interfaces utilisateurs</li>
+              <li>Respecter les bonnes pratiques de développement</li>
+              <li>Faire des tests de validation</li>
             </ul>
           </div>
         </section>
 
         <section class="bloc-competence">
-          <img src="../images/accueil/test.png" alt="photo">
+          <img src="../images/accueil/C02.jpeg" alt="photo">
           <div>
             <h3>
-              Titre compétence 2
+              RNCP41588BC02 - Optimiser des applications informatiques
             </h3>
             <ul>
-              <li>Compétence fondamentale 1</li>
-              <li>Compétence fondamentale 2</li>
-              <li>Compétence fondamentale 3</li>
+              <li>Analyser un problème avec méthode</li>
+              <li>Comparer des algorithmes classiques</li>
+              <li>Utiliser des structures de données adaptées</li>
+              <li>Prendre en compte la sécurité et l'impact environnemental</li>
+            </ul>
+          </div>
+        </section>
+        <section class="bloc-competence">
+          <img src="../images/accueil/C03.jpg" alt="photo">
+          <div>
+            <h3>
+              RNCP41588BC03 - Administrer des systèmes informatiques communicants
+            </h3>
+            <ul>
+              <li>Identifier les composants matériels et logiciels</li>
+              <li>Installer et configurer un système</li>
+              <li>Configurer un poste de travail en réseau</li>
+              <li>Sécuriser les services et les données</li>
+            </ul>
+          </div>
+        </section>
+        <section class="bloc-competence">
+          <img src="../images/accueil/C04.jpg" alt="photo">
+          <div>
+            <h3>
+              RNCP41588BC04 - Gérer des données de l’information
+            </h3>
+            <ul>
+              <li>Interroger et mettre à jour une base de données relationnelle</li>
+              <li>Concevoir une base de données</li>
+              <li>Visualiser et restituer des données</li>
+              <li>Garantir la confidentialité et l'intégrité des données</li>
+            </ul>
+          </div>
+        </section>
+        <section class="bloc-competence">
+          <img src="../images/accueil/C05.jpg" alt="photo">
+          <div>
+            <h3>
+              RNCP41588BC05 - Conduire un projet
+            </h3>
+            <ul>
+              <li>Identifier les besoins du client et de l'utilisateur</li>
+              <li>Formaliser les besoins</li>
+              <li>Utiliser des outils de gestion de projet</li>
+              <li>Suivre l'avancement d'un projet</li>
+            </ul>
+          </div>
+        </section>
+        <section class="bloc-competence">
+          <img src="../images/accueil/C06.jpg" alt="photo">
+          <div>
+            <h3>
+              RNCP41588BC06 - Travailler dans une équipe informatique
+            </h3>
+            <ul>
+              <li>Connaître l'écosystème numérique</li>
+              <li>Comprendre les rôles dans une équipe</li>
+              <li>S'intégrer dans une équipe</li>
+              <li>Faire de la veille technologique</li>
+            </ul>
+          </div>
+        </section>
+        <section class="bloc-competence">
+          <img src="../images/accueil/C07.jpg" alt="photo">
+          <div>
+            <h3>
+              RNCP41588BC07 - Utiliser les outils numériques de référence
+            </h3>
+            <ul>
+              <li>Utiliser les outils numériques et les règles de sécurité informatique</li>
+              <li>Traiter, produire et diffuser l'information</li>
+              <li>Collaborer en interne et en externe</li>
+            </ul>
+          </div>
+        </section>
+        <section class="bloc-competence">
+          <img src="../images/accueil/C08.jpeg" alt="photo">
+          <div>
+            <h3>
+              RNCP41588BC08 - Exploiter des données à des fins d’analyse
+            </h3>
+            <ul>
+              <li>Sélectionner et analyser des ressources avec esprit critique</li>
+              <li>Analyser et synthétiser des données</li>
+              <li>Développer une argumentation</li>
+            </ul>
+          </div>
+        </section>
+        <section class="bloc-competence">
+          <img src="../images/accueil/C09.jpeg" alt="photo">
+          <div>
+            <h3>
+              RNCP41588BC09 - S’exprimer et communiquer à l’oral, à l’écrit, et dans au moins une langue étrangère
+            </h3>
+            <ul>
+              <li>Maîtriser l'expression écrite et orale en français</li>
+              <li>Communiquer clairement dans au moins une langue étrangère</li>
+            </ul>
+          </div>
+        </section>
+        <section class="bloc-competence">
+          <img src="../images/accueil/C10.jpeg" alt="photo">
+          <div>
+            <h3>
+              RNCP41588BC10 - Agir en responsabilité au sein d’une organisation professionnelle
+            </h3>
+            <ul>
+              <li>Situer son rôle et prendre des initiatives</li>
+              <li>Respecter l'éthique, la déontologie et l'environnement</li>
+              <li>Travailler en équipe et en autonomie</li>
+              <li>S'autoévaluer pour s'améliorer</li>
+              <li>Prendre en compte le handicap et l'accessibilité</li>
+            </ul>
+          </div>
+        </section>
+        <section class="bloc-competence">
+          <img src="../images/accueil/C11.jpeg" alt="photo">
+          <div>
+            <h3>
+              RNCP41588BC11 - Se positionner vis à vis d’un champ professionnel
+            </h3>
+            <ul>
+              <li>Identifier les métiers et les parcours possibles</li>
+              <li>Valoriser ses compétences et son projet professionnel</li>
+              <li>Comprendre comment les savoirs sont produits et diffusés</li>
             </ul>
           </div>
         </section>
@@ -121,10 +253,38 @@
             Vie étudiante
           </h2>
           <p>
-            Texte
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et
+            dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex
+            ea commodo consequat.
+          </p>
+          <p>
+            Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
+            Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+          </p>
+          <p>
+            Cum autem commodis intervallata temporibus convivia longa et noxia coeperint apparari vel distributio
+            sollemnium sportularum, anxia deliberatione tractatur an exceptis his quibus vicissitudo debetur, peregrinum
+            invitari conveniet, et si digesto plene consilio id placuerit fieri, is adhibetur qui pro domibus excubat
+            aurigarum aut artem tesserariam profitetur aut secretiora quaedam se nosse confingit.
+          </p>
+          <p>
+            Martinus agens illas provincias pro praefectis aerumnas innocentium graviter gemens saepeque obsecrans, ut
+            ab omni culpa inmunibus parceretur, cum non inpetraret, minabatur se discessurum: ut saltem id metuens
+            perquisitor malivolus tandem desineret quieti coalitos homines in aperta pericula proiectare.
+          </p>
+          <p>
+            Dum haec in oriente aguntur, Arelate hiemem agens Constantius post theatralis ludos atque circenses
+            ambitioso editos apparatu diem sextum idus Octobres, qui imperii eius annum tricensimum terminabat,
+            insolentiae pondera gravius librans, siquid dubium deferebatur aut falsum, pro liquido accipiens et conperto
+            , inter alia excarnificatum Gerontium Magnentianae comitem partis exulari maerore multavit.
+          </p>
+          <p>
+            Metuentes igitur idem latrones Lycaoniam magna parte campestrem cum se inpares nostris fore congressione
+            stataria documentis frequentibus scirent, tramitibus deviis petivere Pamphyliam diu quidem intactam sed
+            timore populationum et caedium, milite per omnia diffuso propinqua, magnis undique praesidiis conmunitam.
           </p>
         </div>
-        <a href="https://iut.univ-tlse3.fr/"><img src="../images/accueil/test.png" alt="photo"></a>
+        <a href="https://www.crous-toulouse.fr/se-restaurer/ou-manger/offres-restauration-crous-toulouse-occitanie/"><img src="../images/accueil/repas.png" alt="photo"></a>
       </article>
     </main>
 
